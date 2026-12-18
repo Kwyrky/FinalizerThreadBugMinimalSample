@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "FinalizerThreadBugMinimalSample (DesktopGL)",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/Platforms/DesktopGL/FinalizerThreadBugMinimalSample.DesktopGL.csproj",
+            "preLaunchTask": "Build: DesktopGL"
+        }
+        ,
+        {
+            "name": "FinalizerThreadBugMinimalSample (DesktopGL4)",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/Platforms/DesktopGL4/FinalizerThreadBugMinimalSample.DesktopGL4.csproj",
+            "preLaunchTask": "Build: DesktopGL4"
+        }
+        ,
+        {
+            "name": "FinalizerThreadBugMinimalSample (DesktopVK)",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/Platforms/DesktopVK/FinalizerThreadBugMinimalSample.DesktopVK.csproj",
+            "preLaunchTask": "Build: DesktopVK"
+        }
+    ]
+}
